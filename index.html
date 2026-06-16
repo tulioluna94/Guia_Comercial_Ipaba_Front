@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Guia Comercial de Ipaba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <h1>Guia Comercial de Ipaba</h1>
+      <p>Encontre, cadastre e divulgue negócios da nossa cidade.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="painel">
+      <h2>Cadastrar empreendedor</h2>
+
+      <form id="formEmpreendedor">
+        <input type="hidden" id="id">
+
+        <label>Nome do negócio *</label>
+        <input type="text" id="nome" placeholder="Ex: Padaria Mistao" required>
+
+        <label>Categoria *</label>
+        <select id="categoria" required>
+          <option value="">Carregando categorias...</option>
+        </select>
+
+        <label>Descrição</label>
+        <textarea id="descricao" placeholder="Descreva brevemente o negócio"></textarea>
+
+        <label>Telefone/WhatsApp *</label>
+        <input type="text" id="telefone" placeholder="Ex: 31999999999" required>
+
+        <label>Instagram</label>
+        <input type="text" id="instagram" placeholder="Ex: @lojaexemplo">
+
+        <label>Endereço</label>
+        <input type="text" id="endereco" placeholder="Ex: Avenida ..., 100, Centro">
+
+        <button type="submit" id="btnSalvar">Cadastrar</button>
+        <button type="button" id="btnCancelar" class="secundario">Cancelar edição</button>
+      </form>
+    </section>
+
+    <section class="painel lista-area">
+      <div class="linha-titulo">
+        <h2>Empreendedores cadastrados</h2>
+        <button onclick="listarEmpreendedores()">Atualizar</button>
+      </div>
+
+      <input type="text" id="busca" placeholder="Buscar por nome ou categoria...">
+
+      <div id="listaEmpreendedores" class="cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Guia Comercial de Ipaba - MVP Full Stack PUC RIO.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

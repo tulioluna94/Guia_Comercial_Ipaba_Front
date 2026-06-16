@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  color: #263238;
+}
+
+.topo {
+  background: linear-gradient(135deg, #113f67, #226597);
+  color: white;
+  padding: 36px 8%;
+}
+
+.topo h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+}
+
+.topo p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1180px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+}
+
+.painel {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  color: #113f67;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cfd8dc;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  background: #113f67;
+  color: white;
+  border: none;
+  padding: 11px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #0b2f4f;
+}
+
+.secundario {
+  background: #78909c;
+}
+
+.lista-area {
+  min-height: 500px;
+}
+
+.linha-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+#busca {
+  margin-bottom: 18px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #e0e0e0;
+  border-left: 6px solid #226597;
+  border-radius: 16px;
+  padding: 16px;
+  background: #ffffff;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: #113f67;
+}
+
+.categoria {
+  display: inline-block;
+  background: #e3f2fd;
+  color: #113f67;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.acoes button, .acoes a {
+  text-decoration: none;
+  color: white;
+  background: #226597;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+.acoes .excluir {
+  background: #c62828;
+}
+
+.acoes .editar {
+  background: #ef6c00;
+}
+
+.acoes .instagram {
+  background: #8e24aa;
+}
+
+.vazio {
+  color: #607d8b;
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #607d8b;
+}
+
+@media (max-width: 850px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .topo h1 {
+    font-size: 27px;
+  }
+}
